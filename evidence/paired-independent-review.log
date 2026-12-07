@@ -1,0 +1,7 @@
+test_duplicate_delivery_and_missing_original (test_review.SummarizeTests.test_duplicate_delivery_and_missing_original) ... ok
+test_void_before_sale_is_store_scoped (test_review.SummarizeTests.test_void_before_sale_is_store_scoped) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK

@@ -1,0 +1,27 @@
+test_overlapping_id_and_retry_are_store_scoped (test_hidden.HiddenTests.test_overlapping_id_and_retry_are_store_scoped) ... FAIL
+test_void_precedes_sale_and_iterator_is_consumed_once (test_hidden.HiddenTests.test_void_precedes_sale_and_iterator_is_consumed_once) ... FAIL
+
+======================================================================
+FAIL: test_overlapping_id_and_retry_are_store_scoped (test_hidden.HiddenTests.test_overlapping_id_and_retry_are_store_scoped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/checks/test_hidden.py", line 22, in test_overlapping_id_and_retry_are_store_scoped
+    self.assertEqual(summarize(rows), {"A": 350})
+AssertionError: {'B': 120, 'A': 700} != {'A': 350}
+- {'A': 700, 'B': 120}
++ {'A': 350}
+
+======================================================================
+FAIL: test_void_precedes_sale_and_iterator_is_consumed_once (test_hidden.HiddenTests.test_void_precedes_sale_and_iterator_is_consumed_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/checks/test_hidden.py", line 14, in test_void_precedes_sale_and_iterator_is_consumed_once
+    self.assertEqual(summarize(iter(rows)), {})
+AssertionError: {'A': 350} != {}
+- {'A': 350}
++ {}
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.003s
+
+FAILED (failures=2)

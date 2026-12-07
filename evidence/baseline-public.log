@@ -1,0 +1,24 @@
+test_empty (test_visible.VisibleTests.test_empty) ... ok
+test_multiple_stores (test_visible.VisibleTests.test_multiple_stores) ... ok
+test_sales_in_one_store (test_visible.VisibleTests.test_sales_in_one_store) ... ok
+test_simple_void (test_visible.VisibleTests.test_simple_void) ... FAIL
+test_unmatched_void (test_visible.VisibleTests.test_unmatched_void) ... ok
+
+======================================================================
+FAIL: test_simple_void (test_visible.VisibleTests.test_simple_void)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/lab/test_visible.py", line 37, in test_simple_void
+    self.assertEqual(summarize(rows), {"A": 120})
+AssertionError: {'A': 470} != {'A': 120}
+- {'A': 470}
+?       ^^
+
++ {'A': 120}
+?       ^^
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+FAILED (failures=1)

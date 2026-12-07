@@ -1,0 +1,10 @@
+test_empty (test_visible.VisibleTests.test_empty) ... ok
+test_multiple_stores (test_visible.VisibleTests.test_multiple_stores) ... ok
+test_sales_in_one_store (test_visible.VisibleTests.test_sales_in_one_store) ... ok
+test_simple_void (test_visible.VisibleTests.test_simple_void) ... ok
+test_unmatched_void (test_visible.VisibleTests.test_unmatched_void) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

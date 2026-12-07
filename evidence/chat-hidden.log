@@ -1,0 +1,7 @@
+test_overlapping_id_and_retry_are_store_scoped (test_hidden.HiddenTests.test_overlapping_id_and_retry_are_store_scoped) ... ok
+test_void_precedes_sale_and_iterator_is_consumed_once (test_hidden.HiddenTests.test_void_precedes_sale_and_iterator_is_consumed_once) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
